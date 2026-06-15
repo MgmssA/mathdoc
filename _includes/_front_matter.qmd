@@ -17,7 +17,7 @@ format:
 has-fontawesome: false
 has-math: true
 has-rating: true
-show-rating: true
+show-solution: true
 # filters:
 #   - highlight-text
 ---
